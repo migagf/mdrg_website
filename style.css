@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Placeholder structural image">
+  <rect width="480" height="360" fill="#ECE6D9"/>
+  <!-- masonry façade -->
+  <g stroke="#C9C1AF" stroke-width="1.5">
+    <rect x="70" y="60" width="340" height="240" fill="#F3EEE3"/>
+    <!-- brick courses -->
+    <line x1="70" y1="100" x2="410" y2="100"/><line x1="70" y1="140" x2="410" y2="140"/>
+    <line x1="70" y1="180" x2="410" y2="180"/><line x1="70" y1="220" x2="410" y2="220"/>
+    <line x1="70" y1="260" x2="410" y2="260"/>
+    <!-- arched openings -->
+    <path d="M120 300 L120 200 A30 30 0 0 1 180 200 L180 300 Z" fill="#E0D9C9"/>
+    <path d="M300 300 L300 200 A30 30 0 0 1 360 200 L360 300 Z" fill="#E0D9C9"/>
+  </g>
+  <!-- seismic crack -->
+  <path d="M240 60 L250 110 L232 150 L256 200 L238 250 L252 300"
+        fill="none" stroke="#C23B22" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- sensor node + reading -->
+  <circle cx="380" cy="92" r="6" fill="#C23B22"/>
+  <polyline points="350,40 360,40 366,28 372,52 378,34 384,44 392,40 410,40"
+            fill="none" stroke="#C23B22" stroke-width="2"/>
+  <text x="240" y="338" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#9A958A">project.jpg</text>
+</svg>
