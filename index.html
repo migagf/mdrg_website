@@ -1,93 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DeJong Research Group — UC Berkeley</title>
-<style>
-    *{box-sizing:border-box;}
-    body{margin:0;background:#ffffff;color:#1a1a1a;
-      font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
-    .container{max-width:820px;margin:0 auto;padding:0 20px;}
-    a{color:#1f3a5f;text-decoration:none;}
-    a:hover{text-decoration:underline;}
-    header.site{border-top:4px solid #1f3a5f;padding:26px 0 0;}
-    .site-title{font-family:Georgia,'Times New Roman',serif;font-size:1.6rem;font-weight:700;margin:0;}
-    .site-title a{color:#1a1a1a;}
-    .site-sub{color:#666;font-size:.9rem;margin:4px 0 0;}
-    nav.main{margin:18px 0 0;border-bottom:1px solid #e5e5e5;padding-bottom:12px;}
-    nav.main a{display:inline-block;margin-right:18px;font-size:.98rem;}
-    nav.main a.active{color:#1a1a1a;font-weight:700;}
-    main{padding:30px 0 44px;}
-    h1{font-family:Georgia,serif;font-size:2rem;font-weight:700;margin:0 0 16px;line-height:1.2;}
-    h2{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;margin:30px 0 10px;}
-    h3{font-size:1.05rem;margin:20px 0 2px;}
-    p{margin:0 0 14px;}
-    ul{margin:0 0 14px;padding-left:22px;}
-    li{margin:0 0 8px;}
-    .muted{color:#666;}
-    .lead{font-size:1.12rem;}
-    .contact{background:#f6f7f9;border:1px solid #e5e5e5;border-radius:6px;padding:14px 18px;margin:22px 0;}
-    .contact p{margin:5px 0;font-size:.95rem;}
-    .year{font-family:Georgia,serif;font-weight:700;margin:26px 0 10px;border-bottom:1px solid #e5e5e5;padding-bottom:5px;}
-    .pub{margin:0 0 14px;}
-    .pub .t{font-weight:600;}
-    .pub .a,.pub .v{color:#666;font-size:.95rem;}
-    .role{color:#666;font-size:.95rem;margin:0 0 2px;}
-    footer.site{border-top:1px solid #e5e5e5;padding:18px 0;color:#666;font-size:.88rem;}
-    @media(max-width:520px){nav.main a{margin-right:12px;}.container{padding:0 16px;}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDM Lab — UC Berkeley</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
-  <div class="container">
-    <header class="site">
-      <p class="site-title"><a href="index.html">DeJong Research Group</a></p>
-      <p class="site-sub">UC Berkeley &middot; Civil &amp; Environmental Engineering</p>
-      <nav class="main">
-        <a href="index.html" class="active">Home</a>
-        <a href="research.html">Research</a>
-        <a href="people.html">People</a>
-        <a href="publications.html">Publications</a>
-        <a href="teaching.html">Teaching</a>
-      </nav>
-    </header>
-    <main>
-      <h1>DeJong Research Group</h1>
-      <p class="lead">
-        We work on earthquake engineering, structural dynamics, and the monitoring and
-        modeling of civil infrastructure.
-      </p>
-      <p>
-        The group is led by Professor Matt DeJong in the Department of Civil and
-        Environmental Engineering at UC Berkeley. Our work integrates structural
-        engineering, computational modeling, and advanced sensing to evaluate the
-        resilience of new and existing structures under both everyday and extreme loads.
-      </p>
 
-      <h2>Research areas</h2>
-      <ul>
-        <li>Earthquake engineering and structural dynamics</li>
-        <li>Structural health monitoring of civil infrastructure</li>
-        <li>Aging and renewable-energy infrastructure</li>
-        <li>Tunneling- and excavation-induced structural damage</li>
-        <li>Masonry and heritage structures</li>
-      </ul>
-      <p><a href="research.html">More about our research &rarr;</a></p>
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#home">SDM<span>Lab</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#news" class="nav-link">News</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
 
-      <div class="contact">
-        <p><strong>Prof. Matt DeJong</strong> &mdash; Ray W. &amp; Shirley Clough Presidential Chair in Structural Engineering</p>
-        <p class="muted">Email: <a href="mailto:dejong@berkeley.edu">dejong@berkeley.edu</a> &nbsp;|&nbsp; <!-- EDIT: confirm address --></p>
-        <p class="muted">Office: [Building, Room] &middot; Department of Civil &amp; Environmental Engineering, UC Berkeley</p>
-        <p class="muted">
-          <a href="https://ce.berkeley.edu/people/faculty/dejong">Faculty page</a> &middot;
-          <a href="https://scholar.google.com/citations?user=EJI5HrEAAAAJ">Google Scholar</a>
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-tag">Structural Dynamics &amp; Monitoring Laboratory</div>
+      <h1 class="hero-title">Engineering <em>resilience</em><br>through structural intelligence</h1>
+      <p class="hero-sub">We develop sensing, monitoring, and computational frameworks to understand, predict, and extend the life of complex engineering structures.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" id="stat-pubs">42</span>
+          <span class="stat-label">Publications</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" id="stat-projects">8</span>
+          <span class="stat-label">Active projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" id="stat-members">14</span>
+          <span class="stat-label">Team members</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH PROJECTS -->
+  <section id="research" class="section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">01 —</span>
+        <h2 class="section-title">Research projects</h2>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- populated by data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications" class="section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">02 —</span>
+        <h2 class="section-title">Selected publications</h2>
+      </div>
+      <div class="pub-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="journal">Journals</button>
+        <button class="filter-btn" data-filter="conference">Conferences</button>
+      </div>
+      <div class="pub-list" id="pubList">
+        <!-- populated by data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">03 —</span>
+        <h2 class="section-title">News &amp; updates</h2>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <!-- populated by data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">04 —</span>
+        <h2 class="section-title">Team</h2>
+      </div>
+      <div class="team-grid" id="teamGrid">
+        <!-- populated by data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-dark">
+    <div class="container contact-inner">
+      <div>
+        <div class="section-num" style="color: var(--gold-mid);">05 —</div>
+        <h2 class="section-title" style="color:#fff; margin-top: 0.5rem;">Join the lab or collaborate</h2>
+        <p style="color:rgba(255,255,255,0.55); font-size:15px; max-width:440px; line-height:1.7; margin-top:1rem;">
+          We welcome prospective PhD students, postdoctoral researchers, and collaborators from academia and industry.
         </p>
       </div>
+      <div class="contact-details">
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:lab@berkeley.edu" class="contact-val">lab@berkeley.edu</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <span class="contact-val">Davis Hall, UC Berkeley<br>Berkeley, CA 94720</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Openings</span>
+          <a href="#" class="contact-val">View current positions →</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    </main>
-    <footer class="site">
-      &copy; 2026 DeJong Research Group &middot; UC Berkeley
-    </footer>
-  </div>
+  <footer>
+    <div class="container footer-inner">
+      <p>© 2025 Structural Dynamics &amp; Monitoring Lab · UC Berkeley</p>
+      <p>Department of Civil &amp; Environmental Engineering</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

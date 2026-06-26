@@ -1,21 +1,85 @@
-# DeJong Research Group — Website (basic)
+# SDM Lab Website
 
-A simple static website. Plain HTML only — no JavaScript, no build step, no external
-files. Each page is self-contained (its styling is inside the page), so it cannot end
-up unstyled even if uploaded one file at a time.
+Research group website for the **Structural Dynamics & Monitoring Laboratory** at UC Berkeley.
 
-## Files (keep them all at the repository ROOT)
-- index.html, research.html, people.html, publications.html, teaching.html
-- .nojekyll  (empty; tells GitHub Pages to serve files as-is)
-- README.md
+## Structure
 
-## Edit
-Open any .html file and replace the text. Look for `EDIT` comments and `[Name]` /
-`[position]` placeholders. To change the look, edit the `<style>` block at the top of
-each file (it is the same in every file).
+```
+sdmlab/
+├── index.html        # Main page
+├── css/
+│   └── style.css     # All styles (Berkeley color scheme)
+├── js/
+│   ├── data.js       # ← EDIT THIS to update lab content
+│   └── main.js       # Renders data, handles interactions
+├── images/           # Add photos here (team, plots, etc.)
+└── README.md
+```
+
+## How to update content
+
+All lab content lives in **`js/data.js`**. No HTML or CSS knowledge needed.
+
+### Add a team member
+Open `js/data.js` and add an entry to `TEAM`:
+```js
+{
+  name: "Dr. New Person",
+  initials: "NP",          // 2 letters shown in avatar
+  role: "postdoc",         // "pi" | "postdoc" | "phd" | "master" | "staff"
+  title: "Postdoctoral Researcher"
+}
+```
+
+### Add a publication
+Add an entry to `PUBLICATIONS`:
+```js
+{
+  year: 2025,
+  title: "Your paper title here",
+  authors: "A. Author, B. Author",
+  venue: "Journal of Structural Engineering",
+  doi: "https://doi.org/10.xxxx/xxxxx",  // leave "" if none
+  type: "journal"  // "journal" | "conference"
+}
+```
+
+### Add a research project
+Add an entry to `PROJECTS`:
+```js
+{
+  tag: "Topic area",
+  name: "Short project title",
+  description: "One or two sentences describing the project."
+}
+```
+
+### Add a news item
+Add an entry to `NEWS`:
+```js
+{
+  date: "June 2025",
+  headline: "Short headline here",
+  body: "A sentence or two about what happened."
+}
+```
+
+### Update lab stats (hero section)
+Edit the `stats` field in the `LAB` object at the top of `data.js`.
+
+---
 
 ## Deploy to GitHub Pages
-1. Put ALL the files at the top level of your repo (you should see index.html on the
-   repo's main page, not inside a folder).
-2. Settings -> Pages -> Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. Wait ~1-2 minutes. Project-site URL: https://<username>.github.io/<repo>/
+
+1. Push this folder to a GitHub repository.
+2. Go to **Settings → Pages**.
+3. Under **Source**, select `main` branch and `/ (root)`.
+4. Your site will be live at `https://yourusername.github.io/repo-name/`.
+
+## Add team photos
+
+1. Place photos (square, at least 200×200px) in the `images/` folder.
+2. In `main.js`, in the team rendering loop, replace the initials avatar with:
+```html
+<img src="images/yourname.jpg" alt="Name" style="width:54px;height:54px;border-radius:50%;object-fit:cover;" />
+```
