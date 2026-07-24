@@ -22,7 +22,7 @@ const LAB = {
 // Fields: tag, name, description
 const PROJECTS = [
   {
-    tag: "Sensing & SHM",
+    tag: "Sensing & Structural Health Monitoring",
     name: "Wireless sensor networks for bridge health monitoring",
     description: "Low-power IoT sensor arrays for real-time structural health monitoring of long-span bridges under environmental and traffic loads."
   },
